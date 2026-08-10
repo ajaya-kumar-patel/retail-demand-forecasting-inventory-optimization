@@ -462,24 +462,6 @@ The project covers:
 * Service-level analysis
 * Store-level inventory optimization
 
-### Out of Scope
-
-The project does not focus on:
-
-* Multi-echelon supply chain optimization
-* Supplier selection
-* Vehicle routing
-* Transportation optimization
-* Warehouse network design
-* Dynamic pricing
-* Reinforcement learning-based inventory control
-* Production scheduling
-* Real-time procurement systems
-* Full causal inference of promotions
-* Real-world supplier contracts and procurement constraints
-
-These can be considered future extensions.
-
 ---
 
 ## 18. Project Goal
